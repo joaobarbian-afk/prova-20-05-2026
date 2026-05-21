@@ -7,10 +7,11 @@ namespace Avaliação.models
 {
     public class Professor : Pessoas
     {
-        
+        public double Salario { get; set; }
+
         public override void Apresentar()
         {
-            Console.WriteLine($" Eu sou o diretor e ganho {Salario} ")
+            Console.WriteLine($" Eu sou o Professor {Nome} tenho {Idade} anos  e ganho {Salario}  ");
         }
     }
 }

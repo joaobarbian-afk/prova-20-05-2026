@@ -7,26 +7,36 @@ namespace Avaliação.models.Q3
 {
     public class ContaPoupanca : Conta
     {
-        public virtual void Sacar(decimal Valor)
+        private double Saldo { get; set; }
+
+        public virtual void Sacar(double Valor)
         {
-            Sacar -= Valor;
+            Saldo -= Valor;
+             Console.WriteLine("Saque Realizado");
         }
 
-        public virtual void Depositar(decimal Valor)
+        public virtual void Depositar(double Valor)
         {
             int dias = 1;
-            for (int i = 0; i < dias.length; i++)
+            for (int i = 0; i < dias; i++)
             {
+                dias++;
                 if (dias >= 28)
                 {
-                    Sacar = (Sacar + Valor) * 0.5;
+                    Saldo = (Saldo + Valor) * 0.50;
                 }
                 else
-                {   
-                    Sacar = Sacar + Valor;
+                {
+                    Saldo = Saldo + Valor;
                     break;
                 }
+                if (dias == 30)
+                {
+                    dias = 1;
+                }
             }
+
+            Console.WriteLine("Deposito Realizado !");
         }
     }
 }

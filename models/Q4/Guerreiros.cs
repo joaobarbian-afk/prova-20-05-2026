@@ -9,7 +9,7 @@ namespace Avaliação.models.Q4
     {
         public bool Espada { get; set; }
 
-        public override void Ataque()
+        public override void TentarAtaque()
         {
             Console.WriteLine($"Quer atacar ?");
             string R = Console.ReadLine()!;
@@ -17,10 +17,13 @@ namespace Avaliação.models.Q4
             if (R == "sim")
             {
                 int DT = 10 + Ataque;
-                ($"Ataque com espada, causo 10 de dano da espada , mais {Ataque} pontos de ataque , dando um total de {DT} ")
+                Console.WriteLine(
+                    $"Ataque com espada, causo 10 de dano da espada , mais {Ataque} pontos de ataque , dando um total de {DT} "
+                );
             }
-            else {
-                ("segue fazendo oque estava ...\n")
+            else
+            {
+                Console.WriteLine("segue fazendo oque estava ...\n");
             }
         }
     }

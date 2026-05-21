@@ -9,9 +9,9 @@ namespace Avaliação.models.Q2
     {
         public override void Apresentar()
         {
-            decimal ST = Salario * 0.20;
-
-            Console.WriteLine($"EU ganho {Salario} com 20% de bonus  que da {ST}");
+            Console.WriteLine(
+                $"EU ganho {Salario} com 20% de bonus  que da ||{(Salario * 0.20)}||\n"
+            );
         }
     }
 }

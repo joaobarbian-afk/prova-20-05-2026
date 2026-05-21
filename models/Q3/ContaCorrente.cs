@@ -7,14 +7,19 @@ namespace Avaliação.models.Q3
 {
     public class ContaCorrente : Conta
     {
-        public override void Sacar(decimal Valor)
+        private double Saldo { get; set; }
+
+        public override void Sacar()
         {
-            Sacar = (Sacar - valor) - *0.05;
+            Saldo = (Saldo - Valor) * 0.05;
+            Console.WriteLine("Saque Realizado");
         }
 
-        public override void Depositar(decimal Valor)
+        public override void Depositar()
         {
-            Sacar += Valor;
+            Saldo += Valor;
+
+            Console.WriteLine("Deposito Realizado !");
         }
     }
-}
+}  

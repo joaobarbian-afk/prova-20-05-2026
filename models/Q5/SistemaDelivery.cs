@@ -10,23 +10,28 @@ namespace Avaliação.models.Q5
         public double ValorPedido { get; set; }
         public double Valortotal { get; set; }
 
-        public void CalcularEntrega()
+        public virtual void CalcularEntrega()
         {
-            console.WriteLine("Qual foi a entrega :\n normal - 10$  \n express-25$ \n internacional-50$")
+            Console.WriteLine(
+                "Qual foi a entrega :\n normal - 10$  \n express-25$ \n internacional-50$"
+            );
             string R = Console.ReadLine()!;
-            if (R == "normla")
+            if (R == "normal")
             {
-                 Valortotal = 10 + ValorPedido;
+                Valortotal = 10 + ValorPedido;
             }
-            else if(R == "express")
+            else if (R == "express")
             {
-            Valortotal = 25 + ValorPedido;
+                Valortotal = 25 + ValorPedido;
             }
-           else {
-           Valortotal = 50 + ValorPedido;
-           }
-            
+            else if (R == "internacional")
+            {
+                Valortotal = 50 + ValorPedido;
+            }
+            else
+            {
+                Console.WriteLine($"resposta invalida");
+            }
         }
-
     }
 }

@@ -9,16 +9,19 @@ namespace Avaliação.models.Q3
     {
         public int Numero { get; set; }
         public string Titular { get; set; }
-        private decimal Saldo { get; set; }
+        private double Saldo { get; set; }
+        public double Valor { get; set; }
 
-        public virtual void Sacar(decimal Valor)
+        public virtual void Sacar()
         {
-            Sacar -= Valor;
+            Saldo -= Valor;
+            Console.WriteLine("Saque Realizado !");
         }
 
-        public virtual void Depositar(decimal Valor)
+        public virtual void Depositar()
         {
-            Sacar += Valor;
+            Saldo += Valor;
+            Console.WriteLine("Deposito Realizado !");
         }
     }
 }

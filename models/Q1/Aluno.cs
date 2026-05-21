@@ -11,21 +11,23 @@ namespace Avaliação.models
 
         public void Teste()
         {
-            if(Nota>7)
+            if (Nota > 7)
             {
-                ("Aprovado")
+                Console.WriteLine("Aprovado");
             }
-            else if (Nota >5.5)
+            else if (Nota > 5.5)
             {
-                ("Aprovado com progressão")
+                Console.WriteLine("Aprovado com progressão");
             }
-            else{
-                ("Reprovado")
+            else
+            {
+                Console.WriteLine("Reprovado");
             }
         }
+
         public override void Apresentar()
         {
-            Console.WriteLine($"Minha nota foi de {Nota} eu estou {Aluno.Teste()}")
+            Console.WriteLine($"Minha nota foi de {Nota}");
         }
     }
 }
